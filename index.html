@@ -104,6 +104,47 @@ body{background:radial-gradient(circle at 20% 0%,#1d2b6b 0%,#0b1020 58%) fixed;f
 .btn.alt{background:#232d5c;color:#eaf1ff}
 .pill,.bub{background:#161d3d;color:#eaf1ff}.bub:before{border-right-color:#161d3d}
 @media (orientation:landscape) and (max-height:620px){.screen{max-width:900px}.mas{margin:0 0 6px}.panda{font-size:44px}}
+
+/* ===== ปรับขนาดตัวอักษรให้พอดีมือถือ ~6 นิ้ว ===== */
+@media (max-width:520px){
+body{font-size:16px}
+.screen{padding:0 12px 12px}
+.bar,.top{height:52px}
+.q{font-size:20px}.th{font-size:20px}.h2{font-size:19px}.sub{font-size:14px}.exp{font-size:17px;line-height:1.6}.pat{font-size:19px;padding:10px}
+.zh{font-size:68px}.zh.sm{font-size:52px}.py{font-size:23px}.big-e{font-size:84px}
+.opt{font-size:18px;min-height:104px;padding:8px;border-width:3px;border-left-width:6px;border-radius:18px}
+.grid{gap:10px}
+.opt .e{font-size:52px}.opt .zh{font-size:42px}.opt .py{font-size:17px}
+.chip{font-size:28px;min-height:52px;padding:8px 14px;margin:4px}
+.btn{font-size:20px;min-height:56px;border-radius:18px}
+.lcard{min-height:84px;padding:10px 14px;gap:10px;margin-bottom:10px}
+.lt{font-size:19px}.le{font-size:42px}.ls{font-size:18px;letter-spacing:1px}
+.shin{font-size:19px}.shin .sp{font-size:36px}
+.stars{font-size:56px;letter-spacing:4px}
+.pill{font-size:17px;padding:5px 12px}
+.in{font-size:16px}
+.panda{font-size:56px}.mas.sm .panda{font-size:40px}
+.bub{padding:9px 12px;font-size:16px}
+.mic{width:88px;height:88px;font-size:40px}
+.snd{width:72px;height:72px;font-size:28px;border-radius:20px}.snd.sm{width:56px;height:56px;font-size:22px}.snd small{font-size:12px}
+.slot{min-height:68px}
+.ex{padding:10px;font-size:16px}
+.x{width:40px;height:40px;font-size:20px}
+.toast{font-size:15px}
+.scroll .pcs{zoom:1}
+.scroll .th{font-size:18px!important}
+.scroll span[style*="font-size:32px"]{font-size:30px!important}
+.sheet{padding:14px 14px calc(18px + env(safe-area-inset-bottom,0px))}
+[style*="font-size:84px"]{font-size:60px!important}
+[style*="font-size:96px"]{font-size:68px!important}
+[style*="font-size:44px"]{font-size:32px!important}
+.pill[style*="font-size:32px"]{font-size:22px!important}
+div[style*="font-size:34px"]{font-size:24px!important}
+.th[style*="font-size:30px"],.th[style*="font-size:32px"]{font-size:22px!important}
+}
+@media (max-width:360px){
+.zh{font-size:58px}.zh.sm{font-size:46px}.opt .zh{font-size:36px}.opt{font-size:16px}.q{font-size:18px}.btn{font-size:18px}.lt{font-size:17px}
+}
 </style>
 </head>
 <body>
